@@ -7,7 +7,8 @@ Ingeniero de software Sr. en Bravo, en el team Octopods, squad Brasil.
 - Elixir, Phoenix y OTP en el día a día, con Ecto, Oban y LiveView.
 - Python para herramientas internas y automatización.
 - Me interesa diseñar sistemas a los que se les pueda agregar una pieza sin tocar el núcleo.
-- Por mi cuenta estudio programación funcional, Haskell y Nix.
+- Por mi cuenta estudio programación funcional, Haskell y Nix. Esos proyectos están en mi cuenta
+  personal, [@CevaMenelao](https://github.com/CevaMenelao).
 
 ## IA aplicada al desarrollo
 
